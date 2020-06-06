@@ -1,4 +1,4 @@
-# Create a Remote Git Repo on https://github.com/
+# Create a Remote Git Repo on GitHub
 
 sbm8, b:gh, LetsGit
 
