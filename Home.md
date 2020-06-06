@@ -11,3 +11,5 @@
 4. git commit -m 'version comments' --> adds the staged files to the repo
 5. git rm <--cached> <files> --> removes files from repo and deletes them, --cached does **NOT** delete them 
 6. git status --> lists untracked, modified and staged files
+
+[Working with GitHub](https://github.com/sbm8/HPI-LetsGit/wiki/Manage-Remote-Repo-on-GitHub)
