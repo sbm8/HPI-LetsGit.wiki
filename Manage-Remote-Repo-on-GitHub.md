@@ -19,3 +19,5 @@ sbm8, b:gh, LetsGit
 * git fetch (fetches files, but does not merge them into the local repo)
 * git merge (merges / commits the fetched files into the local repo)
 * pull = fetch and merge in 1 operation 
+
+[back to home](https://github.com/sbm8/HPI-LetsGit/wiki)
